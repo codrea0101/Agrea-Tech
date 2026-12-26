@@ -1,0 +1,6 @@
+soil_type,ph_range,temperature_c,ec,moisture_pct,nitrogen,phosphorus,potassium,texture
+Sandy,5.5-7.0,10-30,0.1-0.8,5-10,10-20,5-10,10-20,Coarse (gritty)
+Clay,6.0-7.5,15-25,0.4-1.5,20-40,20-30,15-20,20-30,Fine (sticky)
+Loamy,6.0-7.0,15-25,0.2-1.2,10-20,20-40,10-20,20-40,Balanced (smooth)
+Peaty,4.0-6.5,10-20,0.2-0.8,40-60,50-100,20-30,30-40,Spongy
+Saline,7.0-8.5,20-30,>4.0,10-20,5-10,5-10,5-15,Varies

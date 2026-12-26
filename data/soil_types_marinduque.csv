@@ -1,0 +1,6 @@
+soil_type,ph_range,temperature_c,ec,moisture_pct,nitrogen,phosphorus,potassium,texture
+Sandy,5.5-7.0,27-32,0.2-1.0,10-15,40-60,20-30,30-50,"Sandy loam, coarse"
+Clayey,5.0-6.5,26-31,0.5-2.0,15-25,50-80,25-35,40-60,"Clay loam, fine"
+Loamy,5.5-7.0,27-32,0.3-1.5,12-18,45-70,22-32,35-55,"Loam, medium"
+Silty,5.0-6.5,26-31,0.4-1.2,14-20,50-75,24-34,35-55,"Silty loam, smooth"
+Peaty,4.5-6.0,26-30,0.2-0.8,25-35,60-90,30-40,40-60,"Peat, high organic matter"

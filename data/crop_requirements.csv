@@ -1,0 +1,8 @@
+crop,ideal_soil_type,ph,nitrogen_ppm,phosphorus_ppm,potassium_ppm,moisture,temperature_c,ec
+Bell Pepper,Loamy,6.0-6.8,35-50,10-30,100-150,Moderate,25-30,Low
+Carrot,Loamy,,25-40,20-40,50-100,Moderate,15-22,Low
+Tomato,Loamy,,50-70,20-40,150-200,High,20-30,Moderate
+Green Chili,Loamy,,40-60,10-30,150-250,Low,22-30,Moderate
+Lettuce,Clay Loam,,40-60,20-50,80-120,High,10-20,Low
+Mustard Greens,Clay Loam,,40-70,20-50,100-150,Moderate,15-22,Moderate
+Pechay,Clay Loam,,40-60,20-40,100-150,High,15-22,Low
