@@ -1,0 +1,19 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Firmware (PlatformIO / Arduino)
+.pio/
+build/
+*.bin
+*.elf
+
+# Android app
+*.apk
+*.aab
+local.properties
+.gradle/
+.cxx/
+captures/
