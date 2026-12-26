@@ -1,23 +1,25 @@
-# 📱 E-Tusok (Android App)
+# ⚙️ Firmware (ESP32)
 
-This folder holds the **E-Tusok** Android application source.
+This folder holds the **ESP32 firmware** for the AgreaTech device.
 
 ## Responsibilities
 
-- Connect to the AgreaTech device over **Bluetooth**
-- Display live sensor readings (moisture, temperature, conductivity, pH, N, P, K)
-- Recommend crops and show a planting strategy per crop
-- Save every successful prediction to a local **SQLite** database and show it in **History**
-- Provide an in-app **User Manual** and **About** page
+1. Read moisture, temperature, pH, EC, nitrogen, phosphorus and potassium from the **RS485 5-in-1 soil sensor** through the **RS485-to-TTL module**.
+2. Validate readings for completeness, consistency, format and range.
+3. Send the data to the **E-Tusok** app over **Bluetooth**.
 
-## Screens
+## Hardware connections
 
-See the [screenshots in the main README](../README.md#-the-e-tusok-app).
+Wire the board as shown in the [schematic](../assets/diagrams/schematic.png):
 
-## Install
+- ESP32-DevKitC ↔ RS485-to-TTL module ↔ 5-pin soil sensor
+- Battery / USB power through an SPST power switch
 
-1. Build the project in Android Studio, or install the APK on your phone.
-2. Enable **Bluetooth** and pair with the device.
-3. Open the app and accept the permissions on first launch.
+## Build & flash
 
-> Place the app source files in this folder before submitting the repository.
+1. Install the [Arduino IDE](https://www.arduino.cc/en/software) (or PlatformIO) with ESP32 board support.
+2. Open the firmware sketch from this folder.
+3. Select **ESP32 Dev Module**, choose the correct port, and upload.
+4. Power the device and confirm the **LED blinks**, then pair your phone over Bluetooth.
+
+> Place the firmware source files in this folder before submitting the repository.
