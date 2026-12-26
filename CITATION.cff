@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "AgreaTech: Development of a Soil Analysis System for Intelligent Crop Recommendation"
+type: software
+authors:
+  - family-names: Lasic
+    given-names: Shierlene M.
+  - family-names: Rabi
+    given-names: Earlwin Kiale M.
+  - family-names: Logatoc
+    given-names: Krizhia Ann M.
+license: MIT
+abstract: >-
+  A sensor-based soil analysis system for AGREA Farm in Marinduque. A 5-in-1 RS485
+  soil sensor and an ESP32 microcontroller measure moisture, pH, temperature,
+  electrical conductivity and NPK, and send the data over Bluetooth to the E-Tusok
+  Android app, which recommends suitable crops.
+keywords:
+  - precision agriculture
+  - soil analysis
+  - crop recommendation
+  - ESP32
+  - IoT
